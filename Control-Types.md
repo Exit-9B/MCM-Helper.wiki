@@ -4,6 +4,7 @@ The following control types are available:
 - [Header](#header)
 - [Text](#text)
 - [Toggle](#toggle)
+- [HiddenToggle](#hiddentoggle)
 - [Slider](#slider)
 - [Menu](#menu)
 - [Enum](#enum)
@@ -96,7 +97,10 @@ A menu control is a dialog-based type as well. Selecting it will show a sub-menu
   "type": "menu",
   "help": "A menu allows a single selection from multiple choices.",
   "valueOptions": {
-    "options": ["Option 1", "Option 2", "Option 3", "Option 4", "Option 5"]
+    "options": ["Option 1", "Option 2", "Option 3", "Option 4", "Option 5"],
+    "sourceForm": "MCM_Demo.esp|800",   // Optional. Only required if using a different form than the config script.
+    "scriptName": "MyScript",           // Optional. Only required if the specified form has multiple scripts attached.
+    "propertyName": "pSelectedMenuOption"
   }
 }
 ```
@@ -124,6 +128,7 @@ An enum control is similar to a menu control, but its value is stored and retrie
 A color option shows a color swatch dialog when selected. According to the SkyUI developers, they handpicked the best colors in the world for you to choose from. Colors are passed as 0xRRGGBB hexadecimal numbers. So 0xFF0000 is red, 0xFFFFFF is white, 0x000000 is black etc. The `ColorComponent` script provided by SKSE can be used to easily manipulate color values in Papyrus.
 ```
 {
+  "text": "Demo Color",
   "type": "color"
 }
 ```
@@ -132,7 +137,9 @@ A color option shows a color swatch dialog when selected. According to the SkyUI
 A keymap control prompts the user to press a key have the option has been selected. It is not dialog-based, but it may display a confirmation dialog in the event of a conflict.
 ```
 {
-  "type": "keymap"
+  "text": "Demo Keymap",
+  "type": "keymap",
+  "ignoreConflicts": false     // Optional. Defaults to false.
 }
 ```
 
@@ -140,6 +147,12 @@ A keymap control prompts the user to press a key have the option has been select
 An input control shows a text input dialog when selected, which allows the user to enter a text string with the keyboard.
 ```
 {
-  "type": "input"
+  "text": "Demo Input",
+  "type": "input",
+  "valueOptions": {
+    "sourceForm": "MCM_Demo.esp|800",   // Optional. Only required if using a different form than the config script.
+    "scriptName": "MyScript",           // Optional. Only required if the specified form has multiple scripts attached.
+    "propertyName": "pUserInput"
+  }
 }
 ```
