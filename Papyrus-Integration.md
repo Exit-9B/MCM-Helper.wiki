@@ -1,6 +1,11 @@
+Scripts can be informed when the value of a control changes by doing one of the following:
+- Implementing a setting-changed event that the MCM dispatches whenever the user changes a setting.
+- Adding a Papyrus action to an MCM control to pass values to a specified function when they are changed.
+
 # Events
 Your config script (from [[Creating a Config Script]]) can implement events in order to respond to user actions. For instance, the `OnSettingChange` event is dispatched whenever the user changes a setting.
 
+The following events are provided by the config script.
 ```
 ; Event raised when an MCM setting is changed.
 Event OnSettingChange(string a_ID)
@@ -12,6 +17,22 @@ EndEvent
 
 ; Event raised when a config menu is closed.
 Event OnConfigClose()
+EndEvent
+```
+
+Example:
+```
+Scriptname MyMod_ConfigMenu extends MCM_ConfigBase
+
+GlobalVariable Property SliderValue  Auto
+GlobalVariable Property ToggleValue  Auto
+
+Event OnSettingChange(string a_ID)
+    if a_ID == "fSliderValue:Main"
+        SliderValue.SetValue(GetModSettingFloat(a_ID))
+    elseif a_ID == "bToggleValue:Main"
+        ToggleValue.SetValueInt(GetModSettingInt(a_ID))
+    endif
 EndEvent
 ```
 
