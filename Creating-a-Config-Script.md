@@ -1,4 +1,3 @@
-# Creating a config script
 A config menu is controlled by a Papyrus script. MCM Helper does abstract out much of the complexity of SkyUI's original design, but setting up a script is still required.
 
 MCM Helper's config menus have to extend `MCM_ConfigBase`, which is provided by the MCM Helper SDK. This script must be bound to a quest in the Creation Kit.
