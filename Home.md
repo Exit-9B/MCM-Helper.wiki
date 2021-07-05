@@ -1,6 +1,6 @@
 Welcome to the MCM-Helper wiki!
 
-The documentation here, like the project itself, is based on [Fallout 4 MCM](https://github.com/Neanka/MCM_0.1_AS3/wiki) and [SkyUI](https://github.com/schlangster/skyui/wiki/MCM-Quickstart).
+The documentation here, like the project itself, is heavily based on [Fallout 4 MCM](https://github.com/Neanka/MCM_0.1_AS3/wiki) and [SkyUI](https://github.com/schlangster/skyui/wiki/MCM-Quickstart).
 
 The Mod Configuration Menu (MCM) is a control panel for mods that is provided by SkyUI for Skyrim. MCM Helper streamlines access to SkyUI's API by providing its own API, which is more similar to that of F4MCM.
 
