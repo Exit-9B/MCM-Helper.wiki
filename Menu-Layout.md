@@ -11,6 +11,7 @@ This file is written in [JSON](http://www.json.org/) - a lightweight, human-read
   "displayName": "My Awesome Mod",    // The name to be displayed in the MCM menu.
   "minMcmVersion": 1,                 // (Optional) The minimum required MCM versioncode.
   "pluginRequirements": [...],        // (Optional) A list of required plugins.
+  "cursorFillMode": "topToBottom",    // (Optional) Specify whether controls fill top-to-bottom or left-to-right.
   "content": [...],                   // (Optional) The contents of the mod configuration menu.
   "customContent": {...},             // (Optional) An external file (DDS or SWF) to display in the control panel.
   "pages": [{                         // (Optional) Subpages of the config menu.
@@ -42,8 +43,11 @@ This is a list of required plugins for the configuration menu. If the user does 
 }
 ```
 
+## cursorFillMode (optional)
+By default, menus are laid out left-to-right, top-to-bottom. The `cursorFillMode` property can be specified as `topToBottom` to fill top-to-bottom instead.
+
 ## content (optional)
-Your MCM menu layout goes here. Use [[MCM controls|Control Types]] to build your menu. Menus are laid out from top-to-bottom.
+Your MCM menu layout goes here. Use [[MCM controls|Control Types]] to build your menu.
 
 For a full list of the available MCM controls, check out the [[MCM Controls|Control Types]] wiki page.
 
@@ -100,7 +104,7 @@ The corresponding JSON would look something like the following.
 ```
 
 ## pages (optional)
-A configuration menu can have multiple sub-pages to group related settings. To create a page, add a new entry to the pages array. A page must have a display name (`pageDisplayName`) - this specifies the page label that will be shown in the left panel. Page content follows the same format as the top-level [content](#content-optional) array.
+A configuration menu can have multiple sub-pages to group related settings. To create a page, add a new entry to the pages array. A page must have a display name (`pageDisplayName`) - this specifies the page label that will be shown in the left panel. Page content follows the same format as the top-level [content](#content-optional) array. [Custom content](#customcontent-optional) can be used in the same way as well.
 
 ### Example:
 ```
