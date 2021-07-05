@@ -109,7 +109,7 @@ Additionally, unlike most controls, there is a special Papyrus function for alte
 ```
 ; Dynamically override menu options via script.
 ; The supplied ID must refer to a menu control.
-Function SetMenuOptions(string a_ID, string[] a_options)
+Function SetMenuOptions(string a_ID, string[] a_options) native
 ```
 
 # Enum
