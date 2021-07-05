@@ -12,4 +12,6 @@
 
 1. [[Enable Conditions]]
 
+1. [[Localization]]
+
 1. [[Resources]]
