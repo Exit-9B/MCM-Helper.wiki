@@ -24,8 +24,7 @@ Data/
          └── Mod3.ini               Mod Settings for Mod3
 ```
 # Getting Started
-
-A configuration menu must at minimum, have a `config.json` file defined, as well as a quest with an appropriate Papyrus script attached. This file describes the layout of the config menu.
+A configuration menu must at minimum, have a quest with an appropriate Papyrus script attached, and have a `config.json` file defined. This file describes the layout of the config menu.
 
 For information about config scripts, see [[Creating a Config Script]] and [[Papyrus Integration]].  
 For information about `config.json`, see [[Menu Layout]] and [[Control Types]].  
