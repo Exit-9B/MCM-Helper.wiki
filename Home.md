@@ -28,4 +28,4 @@ Data/
 A configuration menu must at minimum, have a `config.json` file defined. This file describes the layout of the config menu.
 
 For information about `config.json`, see [[Menu Layout]] and [[Control Types]].  
-For information about `settings.ini`, see [[Setting Types, Storage and Persistence]].  
+For information about `settings.ini`, see [[Setting Types, Storage, and Persistence]].  
