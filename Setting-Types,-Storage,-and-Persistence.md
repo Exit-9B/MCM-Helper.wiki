@@ -36,12 +36,12 @@ int Property MyIntProperty = 4 Auto
 float Property MyFloatProperty = 1.5 Auto
 bool Property MyBooleanProperty = True Auto
 ```
-A dropdown control retrieving its value from MyIntProperty on the `MCM_Demo.esp|80E` quest:
+An enum control retrieving its value from MyIntProperty on the `MCM_Demo.esp|80E` quest:
 ```
 {
-  "text": "Dropdown Demo",
-  "type": "dropdown",
-  "help": "Dropdown demo with four options.",
+  "text": "Enum Demo",
+  "type": "enum",
+  "help": "Enum demo with four options.",
   "valueOptions": {
     "options": ["Option 1", "Option 2", "Option 3", "Option 4"],
     "sourceType": "PropertyValueInt",
