@@ -3,7 +3,7 @@ Scripts can be informed when the value of a control changes by doing one of the 
 - Adding a Papyrus action to an MCM control to pass values to a specified function when they are changed.
 
 # Events
-Your config script (from [[Creating a Config Script]]) can implement events in order to respond to user actions. For instance, the `OnSettingChange` event is dispatched whenever the user changes a setting.
+Your config script (from [[Creating a Config Script]]) can implement events in order to respond to user actions. For instance, the `OnSettingChange` event is dispatched whenever the user changes a setting. The control must have the `id` property in order to receive this event.
 
 The following events are provided by the config script.
 ```
