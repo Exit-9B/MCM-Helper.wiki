@@ -65,6 +65,14 @@ User settings live in `MCM\Settings\ModName.ini`. This file is automatically cre
 
 ModSettings are recommended if the setting should persist for the game installation, and if it is desirable for users to share configuration files with others.
 
+The data type for each setting is determined based on the first letter. Always ensure that you are using one of these prefixes.
+- `b`: Bool
+- `f`: Float
+- `i`: Int
+- `r`: Color (Comma-separated R,G,B values; Papyrus helper functions available from `ColorComponent` script)
+- `s`: String
+- `u`: Unsigned Int
+
 ## Example
 ```
 {
