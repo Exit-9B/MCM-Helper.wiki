@@ -10,7 +10,7 @@
 
 1. [[Papyrus Integration]]
 
-1. [[Enable Conditions]]
+1. [[Group Conditions]]
 
 1. [[Localization]]
 
