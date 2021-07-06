@@ -56,7 +56,7 @@ For example, if your quest has the formID 0000173E, then you would specify "MyMo
 
 If `sourceForm` is not specified, then the default value is the quest that the config script is attached to.
 
-# Introducing ModSettings
+# ModSettings
 ModSettings are a convenient storage mechanism for mod settings that mods can use to store data.
 
 All mod settings must be defined in `MCM\Config\ModName\settings.ini`.
