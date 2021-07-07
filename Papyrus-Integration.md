@@ -27,17 +27,17 @@ Scriptname MyMod_ConfigMenu extends MCM_ConfigBase
 GlobalVariable Property SliderValue  Auto
 GlobalVariable Property ToggleValue  Auto
 
+Event OnConfigInit()
+    SliderValue.SetValue(GetModSettingFloat("fSliderValue:Main"))
+    ToggleValue.SetValueInt(GetModSettingBool("bToggleValue:Main"))
+EndEvent
+
 Event OnSettingChange(string a_ID)
     if a_ID == "fSliderValue:Main"
         SliderValue.SetValue(GetModSettingFloat(a_ID))
     elseif a_ID == "bToggleValue:Main"
         ToggleValue.SetValueInt(GetModSettingBool(a_ID))
     endif
-EndEvent
-
-Event OnConfigInit()
-    SliderValue.SetValue(GetModSettingFloat("fSliderValue:Main"))
-    ToggleValue.SetValueInt(GetModSettingBool("bToggleValue:Main"))
 EndEvent
 ```
 
