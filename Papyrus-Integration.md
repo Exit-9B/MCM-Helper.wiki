@@ -31,8 +31,13 @@ Event OnSettingChange(string a_ID)
     if a_ID == "fSliderValue:Main"
         SliderValue.SetValue(GetModSettingFloat(a_ID))
     elseif a_ID == "bToggleValue:Main"
-        ToggleValue.SetValueInt(GetModSettingInt(a_ID))
+        ToggleValue.SetValueInt(GetModSettingBool(a_ID))
     endif
+EndEvent
+
+Event OnConfigOpen()
+    SliderValue.SetValue(GetModSettingFloat("fSliderValue:Main"))
+    ToggleValue.SetValueInt(GetModSettingBool("bToggleValue:Main"))
 EndEvent
 ```
 
