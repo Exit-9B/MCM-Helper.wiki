@@ -1,7 +1,7 @@
 In order to support translations of your mod to different languages, you should never write user-facing text directly in scripts or MCM config layouts. This would mean that the only way to translate the mod would be to completely replace those files with alternate language versions, which would be inconvenient and go out of date with every mod update. Fortunately, there is a convenient solution to this issue.
 
-# Background
-The UI framework used by the game has a built-in capability to dynamically look up strings from a string table, based on the current language. The game stores its string translations in `Data/Interface/Translate_LANGUAGE.txt`, where `LANGUAGE` is the current game language (e.g. `Translate_ENGLISH.txt`). Each line in this file is a key/value pair separated by a tab stop. Each key has to start with the `$` sign.
+# Scaleform Translations
+Scaleform, the UI framework used by the game, has a built-in capability to dynamically look up strings from a string table, based on the current language. The game stores its string translations in `Data/Interface/Translate_LANGUAGE.txt`, where `LANGUAGE` is the current game language (e.g. `Translate_ENGLISH.txt`). Each line in this file is a key/value pair separated by a tab stop. Each key has to start with the `$` sign.
 
 For example:
 ```
