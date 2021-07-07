@@ -121,7 +121,8 @@ An enum control is similar to a menu control, but its value is stored and retrie
   "help": "An enum allows a single selection from multiple choices.",
   "valueOptions": {
     "options": ["Option 1", "Option 2", "Option 3", "Option 4", "Option 5"]
-  }}
+  }
+}
 ```
 
 # Color
