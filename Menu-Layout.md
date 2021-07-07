@@ -44,7 +44,7 @@ This is a list of required plugins for the configuration menu. If the user does 
 ```
 
 ## cursorFillMode (optional)
-By default, menus are laid out left-to-right, top-to-bottom. The `cursorFillMode` property can be specified as `topToBottom` to fill top-to-bottom instead.
+By default, menus are laid out left-to-right, top-to-bottom. The `cursorFillMode` property can be specified as `topToBottom` to fill top-to-bottom instead. When defining [[MCM controls|Control Types]], you can override the position of any control by adding a `position` property to it. Specifying `"position": 1` would place a control at the top of the right-hand column, and then everything after it would fill according to the fill mode.
 
 ## content (optional)
 Your MCM menu layout goes here. Use [[MCM controls|Control Types]] to build your menu.
