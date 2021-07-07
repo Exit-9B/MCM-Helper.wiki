@@ -45,7 +45,7 @@ You may also find that you want to define a string that the game already uses, b
 ```
 $MYPREFIX_Delete	Delete
 ```
-For strings where you need to dynamically insert some language-independent text, you can accomplish this using `{}` tokens.
+For strings where you need to dynamically insert some language-independent text, you can accomplish this using `{}` tokens. This is an example from MCM Helper's own translation file.
 ```
 $MCM_KeyAlreadyMappedByMod{}{}	This key is already mapped to:\n"{}"\n({})\n\nAre you sure you want to continue?
 ```
