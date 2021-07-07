@@ -35,7 +35,7 @@ Event OnSettingChange(string a_ID)
     endif
 EndEvent
 
-Event OnConfigOpen()
+Event OnConfigInit()
     SliderValue.SetValue(GetModSettingFloat("fSliderValue:Main"))
     ToggleValue.SetValueInt(GetModSettingBool("bToggleValue:Main"))
 EndEvent
