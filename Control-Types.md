@@ -6,6 +6,7 @@ The following control types are available:
 - [Toggle](#toggle)
 - [HiddenToggle](#hiddentoggle)
 - [Slider](#slider)
+- [Stepper](#stepper)
 - [Menu](#menu)
 - [Enum](#enum)
 - [Color](#color)
@@ -30,7 +31,7 @@ A header control shows a decorated title text. It can be used to group several c
 ```
 
 # Text
-A text control displays a generic text/value pair. What you do with it, is up to you. Examples could be a text-based "On/Off" toggle or an uni-directional option stepper. You could also set up a text option for an "Uninstall" button.
+A text control displays a generic text/value pair. You can make it behave like a button by assigning an [[action|Papyrus Integration#control action]] to it. For example, you could set up a text option for an "Uninstall" button.
 ```
 {
   "text": "My text here",
@@ -85,6 +86,19 @@ Unlike the previous control types, slider controls are dialog-based. This means 
     "min": 0,
     "max": 1,
     "step": 0.01
+  }
+}
+```
+
+# Stepper
+A stepper allows a single selection from multiple choices. It will step to the next choice every time it is selected. Its value is stored and retrieved as an integer indicating an index.
+```
+{
+  "text": "Demo Stepper",
+  "type": "stepper",
+  "help": "A stepper allows a single selection from multiple choices.",
+  "valueOptions": {
+    "options": ["On", "Off"]
   }
 }
 ```
