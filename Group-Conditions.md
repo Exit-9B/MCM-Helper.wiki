@@ -11,6 +11,8 @@ To do this, assign all controls belonging to the advanced options to a group ID.
 }
 ```
 
+The possible `groupBehavior` values are `disable`, `hide`, and `skip`. The `skip` option allows you to dynamically change the layout of a page, but you will need to call `ForcePageReset` from the Papyrus script in order to update a page that is already shown.
+
 Then assign the `groupControl` property with the same group ID to the control whose state should determine whether the group is displayed.
 ```
 {
@@ -29,6 +31,9 @@ The following are equivalent:
 - `"groupCondition": 1`
 - `"groupCondition": [1]`
 - `"groupCondition": {"OR": [1]}`
+
+### Display if groupControl 1 is false.
+- `"groupCondition": {"NOT": 1}`
 
 ### Display if either groupControl 1 _OR_ 2 is true.
 - `"groupCondition": [1, 2]`
