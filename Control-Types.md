@@ -60,7 +60,7 @@ A toggle control displays a text label and a check box.
 ```
 
 # HiddenToggle
-A hiddenToggle is an ON/OFF control that is not displayed in the menu (and therefore does not advance the cursor). You can use it to have the value of a global variable or script property be a groupControl (see [[Enable Conditions]]).
+A hiddenToggle is an ON/OFF control that is not displayed in the menu (and therefore does not advance the cursor). You can use it to have the value of a global variable or script property be a groupControl (see [[Group Conditions]]).
 ```
 {
   "type": "hiddenToggle",
