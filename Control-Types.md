@@ -112,9 +112,9 @@ A menu control is a dialog-based type as well. Selecting it will show a sub-menu
   "help": "A menu allows a single selection from multiple choices.",
   "valueOptions": {
     "options": ["Option 1", "Option 2", "Option 3", "Option 4", "Option 5"],
-    "shortNames": ["1", "2", "3", "4", "5"],   // Optional. Names that will be displayed on the page if the full strings are too long.
-    "sourceForm": "MCM_Demo.esp|800",          // Optional. Only required if using a different form than the config script.
-    "scriptName": "MyScript",                  // Optional. Only required if the specified form has multiple scripts attached.
+    "shortNames": ["1", "2", "3", "4", "5"], // Optional. Alternate option names to display on the page.
+    "sourceForm": "MCM_Demo.esp|800",        // Optional. Only required if using a different form than the config script.
+    "scriptName": "MyScript",                // Optional. Only required if the specified form has multiple scripts attached.
     "propertyName": "pSelectedMenuOption"
   }
 }
@@ -136,7 +136,7 @@ An enum control is similar to a menu control, but its value is stored and retrie
   "help": "An enum allows a single selection from multiple choices.",
   "valueOptions": {
     "options": ["Option 1", "Option 2", "Option 3", "Option 4", "Option 5"],
-    "shortNames": ["1", "2", "3", "4", "5"]    // Optional. Names that will be displayed on the page if the full strings are too long.
+    "shortNames": ["1", "2", "3", "4", "5"]  // Optional. Names that will be displayed on the page if the full strings are too long.
   }
 }
 ```
