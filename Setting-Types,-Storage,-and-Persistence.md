@@ -46,7 +46,8 @@ An enum control retrieving its value from MyIntProperty on the `MCM_Demo.esp|80E
     "options": ["Option 1", "Option 2", "Option 3", "Option 4"],
     "sourceType": "PropertyValueInt",
     "sourceForm": "MCM_Demo.esp|80E",
-    "propertyName": "MyIntProperty"
+    "propertyName": "MyIntProperty",
+    "defaultValue": 0              // Optional. This value will be selected when the user resets the control to default.
   }
 }
 ```
@@ -139,7 +140,8 @@ GlobalValues are recommended if the setting should be saved with the savegame/ch
     "max": 23,
     "step": 1,
     "sourceType": "GlobalValue",
-    "sourceForm": "Skyrim.esm|38"
+    "sourceForm": "Skyrim.esm|38",
+    "defaultValue": 12             // Optional. This value will be selected when the user resets the control to default.
   }
 }
 ```
