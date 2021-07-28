@@ -13,6 +13,7 @@ Data/
     ├── Config/
     │   ├── Mod1/
     │   │   ├── config.json         (Required) Menu Layout
+    │   │   ├── keybinds.json       (Optional) Keybind Definitions
     │   │   ├── settings.ini        (Optional) Mod Setting Defaults
     │   ├── Mod2/
     │   │   └── ...
@@ -29,3 +30,4 @@ A configuration menu must at minimum, have a quest with an appropriate Papyrus s
 For information about config scripts, see [[Creating a Config Script]] and [[Papyrus Integration]].  
 For information about `config.json`, see [[Menu Layout]] and [[Control Types]].  
 For information about `settings.ini`, see [[Setting Types, Storage, and Persistence]].  
+For information about `keybinds.json`, see [[Hotkeys]].  
