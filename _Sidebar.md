@@ -10,6 +10,8 @@
 
 1. [[Papyrus Integration]]
 
+1. [[Hotkeys]]
+
 1. [[Group Conditions]]
 
 1. [[Localization]]
