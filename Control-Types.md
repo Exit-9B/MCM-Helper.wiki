@@ -160,8 +160,8 @@ _`ignoreConflicts`_: (Optional) Suppresses warning messages when the user choose
 ```
 {
   "id": "demo_hotkey",
-  "text": "Demo Hotkey",
-  "type": "hotkey",
+  "text": "Demo Keymap",
+  "type": "keymap",
   "help": "This hotkey does something cool.",
   "ignoreConflicts": false     // Optional. Defaults to false.
 }
