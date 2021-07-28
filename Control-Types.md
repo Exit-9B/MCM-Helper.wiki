@@ -43,7 +43,7 @@ A text control displays a generic text/value pair. You can make it behave like a
   "action": {                     // Optional. Allows you to make the control behave as a button.
     "type": "CallFunction",
     "form": "MCM_Demo.esp|800",   // Optional. Only required if using a different form than the config script.
-    "scriptName": "MyScript",     // Optional. Only required if the specified form has multiple scripts attached.
+    "scriptName": "MyScript",     // Optional. Only required if using a different script than the config script.
     "function": "SetIntensity",
     "params": [50.0]
   }
@@ -114,7 +114,7 @@ A menu control is a dialog-based type as well. Selecting it will show a sub-menu
     "options": ["Option 1", "Option 2", "Option 3", "Option 4", "Option 5"],
     "shortNames": ["1", "2", "3", "4", "5"], // Optional. Alternate option names to display on the page.
     "sourceForm": "MCM_Demo.esp|800",        // Optional. Only required if using a different form than the config script.
-    "scriptName": "MyScript",                // Optional. Only required if the specified form has multiple scripts attached.
+    "scriptName": "MyScript",                // Optional. Only required if using a different script than the config script.
     "propertyName": "pSelectedMenuOption"
   }
 }
@@ -151,12 +151,34 @@ A color option shows a color swatch dialog when selected. According to the SkyUI
 ```
 
 # Keymap
-A keymap control prompts the user to press a key have the option has been selected. It is not dialog-based, but it may display a confirmation dialog in the event of a conflict.
+A keymap control prompts the user to press a key when it is selected. It is not dialog-based, but it may display a confirmation dialog in the event of a conflict.
+
+MCM Helper provides the capability to easily implement hotkeys to execute an action when a key is pressed. These hotkeys must be defined in `keybinds.json`. See [[Hotkeys]].
+
+`id`: The hotkey identifier. This must match the keybind definition in `keybinds.json`.  
+_`ignoreConflicts`_: (Optional) Suppresses warning messages when the user chooses a key that conflicts with another mod action or game function. Defaults to false if not specified.
+```
+{
+  "id": "demo_hotkey",
+  "text": "Demo Hotkey",
+  "type": "hotkey",
+  "help": "This hotkey does something cool.",
+  "ignoreConflicts": false     // Optional. Defaults to false.
+}
+```
+
+Alternatively, the keymap control can simply store a keycode as an integer. These can be implemented as hotkeys using SKSE's `RegisterForKey` function.
+
 ```
 {
   "text": "Demo Keymap",
   "type": "keymap",
-  "ignoreConflicts": false     // Optional. Defaults to false.
+  "ignoreConflicts": false,
+  "valueOptions": {
+    "sourceType": "PropertyValueInt",
+    "sourceForm": "MCM_Demo.esp|800",
+    "propertyName": "pKeyCode"
+  }
 }
 ```
 
@@ -168,7 +190,7 @@ An input control shows a text input dialog when selected, which allows the user 
   "type": "input",
   "valueOptions": {
     "sourceForm": "MCM_Demo.esp|800",   // Optional. Only required if using a different form than the config script.
-    "scriptName": "MyScript",           // Optional. Only required if the specified form has multiple scripts attached.
+    "scriptName": "MyScript",           // Optional. Only required if using a different script than the config script.
     "propertyName": "pUserInput"
   }
 }
