@@ -10,7 +10,7 @@ The following control types are available:
 - [Menu](#menu)
 - [Enum](#enum)
 - [Color](#color)
-- [KeyMap](#keymap)
+- [Keymap](#keymap)
 - [Input](#input)
 
 # Empty
