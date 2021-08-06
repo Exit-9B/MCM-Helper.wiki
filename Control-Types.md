@@ -77,11 +77,14 @@ A hiddenToggle is an ON/OFF control that is not displayed in the menu (and there
 
 # Slider
 Unlike the previous control types, slider controls are dialog-based. This means selecting the option won't immediately result in a setting change event, but instead a dialog is opened. The dialog prompts the user to choose a value within a specified range.
+
+With the `formatString` property you can embed the slider value in a string, e.g. `"Every {0} hours"`, where `{0}` is replaced by the current value. The number inside the brackets sets the decimal places: A value of 1 with format string `{2}` is displayed as `1.00`.
 ```
 {
   "text": "Demo Slider",
   "type": "slider",
   "help": "A standard slider with constraints. Range: 0-1, Step: 0.01.",
+  "formatString": "{2}",
   "valueOptions": {
     "min": 0,
     "max": 1,
