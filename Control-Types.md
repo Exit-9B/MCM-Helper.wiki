@@ -84,11 +84,11 @@ With the `formatString` property you can embed the slider value in a string, e.g
   "text": "Demo Slider",
   "type": "slider",
   "help": "A standard slider with constraints. Range: 0-1, Step: 0.01.",
-  "formatString": "{2}",
   "valueOptions": {
     "min": 0,
     "max": 1,
-    "step": 0.01
+    "step": 0.01,
+    "formatString": "{2}"
   }
 }
 ```
