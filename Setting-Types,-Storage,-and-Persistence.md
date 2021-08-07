@@ -22,7 +22,7 @@ Valid options for `sourceType` are:
 - ModSettingBool
 - ModSettingInt
 - ModSettingFloat
-- GlobalValue
+- GlobalValue *(added in v1.1.0 - version code 5)*
 
 # Papyrus
 The MCM can read and write to Papyrus script properties.
