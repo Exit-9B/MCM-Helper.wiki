@@ -12,8 +12,12 @@ The following MCM controls accept values:
 | Enum         | Int        |
 | Color        | Int        |
 | Keymap       | Int        |
+| Text         | String     |
+| Menu         | String     |
+| Input        | String     |
 
-To specify a value source type, set `sourceType` in the control's `valueOptions`.
+To specify a value (Bool, Int, or Float) source type, set `sourceType` in the control's `valueOptions`.  
+Text (String) source types are used automatically for the appropriate controls depending on the `id` or `propertyName` properties.
 
 Valid options for `sourceType` are:
 - PropertyValueBool
