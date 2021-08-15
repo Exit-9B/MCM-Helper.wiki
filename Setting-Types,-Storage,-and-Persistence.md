@@ -1,7 +1,7 @@
 The MCM offers three mechanisms for modders to store mod settings.
-1. Papyrus
-2. Mod Settings
-3. Global Values
+1. [Papyrus](#papyrus)
+2. [Mod Settings](#modsettings)
+3. [Global Values](#global-values)
 
 The following MCM controls accept values:
 
