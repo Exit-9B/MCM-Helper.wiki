@@ -32,6 +32,7 @@ e.g. For a mod named `MyAwesomeMod.esp`, `modName` should be `MyAwesomeMod` and 
 
 ## minMcmVersion (optional)
 (_Supported from v1.2.2 - version code 9_)
+
 `minMcmVersion` is the minimum MCM Helper version-code that your menu requires. If the user has an older version of MCM Helper installed, they will be required to update before they can access the menu.
 
 ## pluginRequirements (optional)
