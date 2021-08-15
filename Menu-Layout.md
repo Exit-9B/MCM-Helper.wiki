@@ -31,7 +31,8 @@ e.g. For a mod named `MyAwesomeMod.esp`, `modName` should be `MyAwesomeMod` and 
 `displayName` is the name that will be displayed in the left panel in the MCM.
 
 ## minMcmVersion (optional)
-`minMcmVersion` is the minimum MCM version-code that your menu requires. If the user has an older version of MCM installed, they will be asked to update the MCM before they can access the menu.
+(_Supported from v1.2.2 - version code 9_)
+`minMcmVersion` is the minimum MCM version-code that your menu requires. If the user has an older version of MCM Helper installed, they will be required to update before they can access the menu.
 
 ## pluginRequirements (optional)
 (_Added in v1.0.2 - version code 3_)
