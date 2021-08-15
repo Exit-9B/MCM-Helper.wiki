@@ -9,7 +9,7 @@ This file is written in [JSON](http://www.json.org/) - a lightweight, human-read
 {
   "modName": "MyAwesomeMod",          // Your plugin name, without the extension.
   "displayName": "My Awesome Mod",    // The name to be displayed in the MCM menu.
-  "minMcmVersion": 1,                 // (Optional) The minimum required MCM versioncode.
+  "minMcmVersion": 1,                 // (Optional) The minimum required MCM Helper version code.
   "pluginRequirements": [...],        // (Optional) A list of required plugins.
   "cursorFillMode": "topToBottom",    // (Optional) Specify whether controls fill top-to-bottom or left-to-right.
   "content": [...],                   // (Optional) The contents of the mod configuration menu.
@@ -32,7 +32,7 @@ e.g. For a mod named `MyAwesomeMod.esp`, `modName` should be `MyAwesomeMod` and 
 
 ## minMcmVersion (optional)
 (_Supported from v1.2.2 - version code 9_)
-`minMcmVersion` is the minimum MCM version-code that your menu requires. If the user has an older version of MCM Helper installed, they will be required to update before they can access the menu.
+`minMcmVersion` is the minimum MCM Helper version-code that your menu requires. If the user has an older version of MCM Helper installed, they will be required to update before they can access the menu.
 
 ## pluginRequirements (optional)
 (_Added in v1.0.2 - version code 3_)
