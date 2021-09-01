@@ -126,12 +126,12 @@ A menu control is a dialog-based type as well. Selecting it will show a sub-menu
 Additionally, unlike most controls, there is a special Papyrus function for altering the options displayed in a menu control at runtime.
 ```
 ; Dynamically override menu options via script.
-; The supplied ID must refer to a menu control.
+; The supplied ID must refer to a menu or enum control.
 Function SetMenuOptions(string a_ID, string[] a_options, string[] a_shortNames = none) native
 ```
 
 # Enum
-An enum control is similar to a menu control, but its value is stored and retrieved as an integer indicating an index, rather than a string. Unlike the menu control, its options cannot be altered via script.
+An enum control is similar to a menu control, but its value is stored and retrieved as an integer indicating an index, rather than a string. Like menu controls, enum controls can also have their options altered via script _(added in v1.2.0 - version code 7)_.
 ```
 {
   "text": "Demo Enum",
