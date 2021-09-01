@@ -11,7 +11,7 @@ The following events are provided by the config script.
 Event OnSettingChange(string a_ID)
 EndEvent
 
-; Event raised when a new page is selected, including the initial empty page.
+; Event raised when a new page is selected, including the initial empty page. (Added in v1.3.0 - version code 11)
 Event OnPageSelect(string a_page)
 EndEvent
 
