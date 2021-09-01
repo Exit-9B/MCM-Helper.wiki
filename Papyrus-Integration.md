@@ -11,6 +11,10 @@ The following events are provided by the config script.
 Event OnSettingChange(string a_ID)
 EndEvent
 
+; Event raised when a new page is selected, including the initial empty page.
+Event OnPageSelect(string a_page)
+EndEvent
+
 ; Event raised when a config menu is opened.
 Event OnConfigOpen()
 EndEvent
