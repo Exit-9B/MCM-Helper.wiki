@@ -3,9 +3,9 @@ Group conditions allow you to enable or display different sets of [[MCM Controls
 For example, a mod's Advanced Settings can be set to display only if a toggle labeled `Show Advanced Options` is turned on, and otherwise stay hidden if the option is off.
 
 To do this, assign all controls belonging to the advanced options to a group ID.
-```
+```jsonc
 {
-  ... (an advanced option control)
+  ... // (an advanced option control)
   "groupCondition": 1
   "groupBehavior": "hide"     // Optional. Defaults to "disable".
 }
@@ -14,9 +14,9 @@ To do this, assign all controls belonging to the advanced options to a group ID.
 The possible `groupBehavior` values are `disable`, `hide`, and `skip`. The `skip` option allows you to dynamically change the layout of a page, but you will need to call `ForcePageReset` from the Papyrus script in order to update a page that is already shown.
 
 Then assign the `groupControl` property with the same group ID to the control whose state should determine whether the group is displayed.
-```
+```jsonc
 {
-  ... (the Show Advanced Options switcher)
+  ... // (the Show Advanced Options switcher)
   "groupControl": 1
 }
 ```
