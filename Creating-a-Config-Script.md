@@ -5,10 +5,12 @@ MCM Helper's config menus have to extend `MCM_ConfigBase`, which is provided by 
 Consequently, to create a new config menu for your mod, you have to
 
 - create a new script that will control your config menu. For now, it doesn't have to be more than this:  
-`Scriptname MyConfigMenu extends MCM_ConfigBase`
+```psc
+Scriptname MyConfigMenu extends MCM_ConfigBase
+```
 
 - create a new quest and attach your script to it.  
-(Caution: In the Creation Kit, you must click OK on the Quest dialog in order to finish creating the form, *before* you attach any scripts to it. Otherwise it will crash.)
+(**Caution**: In the Creation Kit, you must click OK on the Quest dialog in order to finish creating the form, *before* you attach any scripts to it. Otherwise it will crash.)
 
 After this, there is one, very important, thing left to do here. Each config menu has to run some maintenance code when the game is reloaded. This has to be set up manually:
 
