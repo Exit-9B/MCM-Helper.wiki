@@ -23,7 +23,7 @@ This action type can be used to determine whether a key is currently being held 
 Runs the specified console command. This will also log the command to the command console.
 
 # Example
-```
+```jsonc
 {
   "modName": "MCM_Demo",
   "keybinds": [
