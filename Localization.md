@@ -67,7 +67,7 @@ $Help	Hilfe
 to `Data/Interface/Translations/MyMod_GERMAN.txt` etc.
 
 Then, in the config menu, name your pages accordingly:
-```
+```jsonc
 {
   ...
   "pages": [
