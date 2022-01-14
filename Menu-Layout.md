@@ -5,7 +5,7 @@ This file is written in [JSON](http://www.json.org/) - a lightweight, human-read
 [[MCM controls|Control Types]] - such as sliders, toggle buttons, and text - are used to build up a menu.
 
 # JSON File Layout
-```
+```jsonc
 {
   "modName": "MyAwesomeMod",          // Your plugin name, without the extension.
   "displayName": "My Awesome Mod",    // The name to be displayed in the MCM menu.
@@ -41,7 +41,7 @@ e.g. For a mod named `MyAwesomeMod.esp`, `modName` should be `MyAwesomeMod` and 
 This is a list of required plugins for the configuration menu. If the user does not have a required plugin installed and enabled, they will be notified which plugins are missing.
 
 ### Example
-```
+```jsonc
 {
   "pluginRequirements": ["SomeMod.esp", "AnotherMod.esp"]
 }
@@ -56,7 +56,7 @@ Your MCM menu layout goes here. Use [[MCM controls|Control Types]] to build your
 For a full list of the available MCM controls, check out the [[MCM Controls|Control Types]] wiki page.
 
 Here is a simple example that displays a header titled "Hello World!" with a text control below it.
-```
+```jsonc
 {
   ...
   "content": [
@@ -78,7 +78,7 @@ This allows you to load content from an external file into the config area. This
 Supported source file formats are SWF for Flash movies and DDS for images. PNG and some other image formats may work as well, but they will most likely be imported in bad quality.
 
 Here is a simple example of how to specify custom content.
-```
+```jsonc
 {
   ...
   "customContent": {
@@ -96,7 +96,7 @@ Y offset = 223 - (imageHeight / 2) = 223 - 128 = 95
 ```
 
 The corresponding JSON would look something like the following.
-```
+```jsonc
 {
   ...
   "customContent": {
@@ -111,7 +111,7 @@ The corresponding JSON would look something like the following.
 A configuration menu can have multiple sub-pages to group related settings. To create a page, add a new entry to the pages array. A page must have a display name (`pageDisplayName`) - this specifies the page label that will be shown in the left panel. Page content follows the same format as the top-level [content](#content-optional) array. [Custom content](#customcontent-optional) can be used in the same way as well.
 
 ### Example:
-```
+```jsonc
 {
   ...
   "pages": [
