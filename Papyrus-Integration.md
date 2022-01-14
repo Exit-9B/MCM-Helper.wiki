@@ -6,7 +6,7 @@ Scripts can be informed when the value of a control changes by doing one of the 
 Your config script (from [[Creating a Config Script]]) can implement events in order to respond to user actions. For instance, the `OnSettingChange` event is dispatched whenever the user changes a setting. The control must have the `id` property in order to receive this event.
 
 The following events are provided by the config script.
-```
+```psc
 ; Event raised when an MCM setting is changed.
 Event OnSettingChange(string a_ID)
 EndEvent
@@ -25,7 +25,7 @@ EndEvent
 ```
 
 Example:
-```
+```psc
 Scriptname MyMod_ConfigMenu extends MCM_ConfigBase
 
 GlobalVariable Property SliderValue  Auto
@@ -57,12 +57,13 @@ e.g. `"{i}42"`
 Action types:
 - CallFunction
 - CallGlobalFunction
-```
+```jsonc
 {
   ...
   "action": {
     "type": "CallFunction",
     "form": "MCM_Demo.esp|800",
+    "scriptName": "MCM_DemoScript",
     "function": "OnSliderValueChanged",
     "params": ["{value}"]
   }
