@@ -41,7 +41,7 @@ float Property MyFloatProperty = 1.5 Auto
 bool Property MyBooleanProperty = True Auto
 ```
 An enum control retrieving its value from MyIntProperty on the `MCM_Demo.esp|80E` quest:
-```
+```jsonc
 {
   "text": "Enum Demo",
   "type": "enum",
@@ -49,9 +49,10 @@ An enum control retrieving its value from MyIntProperty on the `MCM_Demo.esp|80E
   "valueOptions": {
     "options": ["Option 1", "Option 2", "Option 3", "Option 4"],
     "sourceType": "PropertyValueInt",
-    "sourceForm": "MCM_Demo.esp|80E",
+    "sourceForm": "MCM_Demo.esp|80E", // Optional. Only required if using a different form than the config script.
+    "scriptName": "MCM_DemoScript",   // Optional. Only required if using a different script than the config script.
     "propertyName": "MyIntProperty",
-    "defaultValue": 0              // Optional. This value will be selected when resetting to default.
+    "defaultValue": 0                 // Optional. This value will be selected when resetting to default.
   }
 }
 ```
@@ -79,7 +80,7 @@ The data type for each setting is determined based on the first letter. Always e
 - `u`: Unsigned Int
 
 ## Example
-```
+```jsonc
 {
   "id": "fSliderValue:Main",
   "text": "Demo Slider",
@@ -134,7 +135,7 @@ GlobalValues are stored internally as floats. They can also be used for integers
 GlobalValues are recommended if the setting should be saved with the savegame/character or is not suitable for storage outside the savegame.
 
 ## Example
-```
+```jsonc
 {
   "text": "Game Hour",
   "type": "slider",
