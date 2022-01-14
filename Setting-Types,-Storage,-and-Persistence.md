@@ -35,7 +35,7 @@ To ensure your Papyrus Properties are accessible to the MCM, ensure that they ar
 
 ## Example
 Example property declarations in a Papyrus script:
-```
+```psc
 int Property MyIntProperty = 4 Auto
 float Property MyFloatProperty = 1.5 Auto
 bool Property MyBooleanProperty = True Auto
@@ -98,7 +98,7 @@ The data type for each setting is determined based on the first letter. Always e
 Papyrus functions are available for retrieving and setting ModSettings, either locally in your config script or globally from the `MCM` script.
 
 Config script:
-```
+```psc
 ; Obtains the value of a mod setting.
 int Function GetModSettingInt(string a_settingName) native
 bool Function GetModSettingBool(string a_settingName) native
@@ -113,7 +113,7 @@ Function SetModSettingString(string a_settingName, string a_value) native
 ```
 
 MCM script:
-```
+```psc
 ; Obtains the value of a mod setting.
 int Function GetModSettingInt(string a_modName, string a_settingName) native global
 bool Function GetModSettingBool(string a_modName, string a_settingName) native global
