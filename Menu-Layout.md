@@ -22,6 +22,13 @@ This file is written in [JSON](http://www.json.org/) - a lightweight, human-read
 ```
 
 # Top-level properties
+## $schema
+(_Added in v1.4.0 - version code 13_)
+
+This property is ignored by MCM Helper but is supported by some text editors, such as Visual Studio Code, to validate the file against a JSON Schema specification. The current schema can be found here:
+
+https://github.com/Exit-9B/MCM-Helper/blob/main/docs/config.schema.json
+
 ## modName (required)
 `modName` is the primary identifier for your mod in the MCM. This value should be set to your plugin name, without the file extension. This value must be unique and must match your directory name `MCM\Config\ModName\`.
 
