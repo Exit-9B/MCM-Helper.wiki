@@ -25,6 +25,7 @@ Runs the specified console command. This will also log the command to the comman
 # Example
 ```jsonc
 {
+  "$schema": "https://raw.githubusercontent.com/Exit-9B/MCM-Helper/main/docs/keybinds.schema.json",
   "modName": "MCM_Demo",
   "keybinds": [
     {
