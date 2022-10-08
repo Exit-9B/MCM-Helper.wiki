@@ -7,9 +7,10 @@ This file is written in [JSON](http://www.json.org/) - a lightweight, human-read
 # JSON File Layout
 ```jsonc
 {
+  "$schema": "https://raw.githubusercontent.com/Exit-9B/MCM-Helper/main/docs/config.schema.json",
   "modName": "MyAwesomeMod",          // Your plugin name, without the extension.
   "displayName": "My Awesome Mod",    // The name to be displayed in the MCM menu.
-  "minMcmVersion": 9,                 // (Optional) The minimum required MCM Helper version code.
+  "minMcmVersion": 13,                // (Optional) The minimum required MCM Helper version code.
   "pluginRequirements": [...],        // (Optional) A list of required plugins.
   "cursorFillMode": "topToBottom",    // (Optional) Specify whether controls fill top-to-bottom or left-to-right.
   "content": [...],                   // (Optional) The contents of the mod configuration menu.
